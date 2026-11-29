@@ -1,0 +1,143 @@
+{
+  "data_file": "maritime_sensor_data_hard.csv",
+  "selection_rule": "highest mean cross-validation ROC-AUC among the ML models",
+  "results": {
+    "baseline_vibration": {
+      "precision": 0.8064516129032258,
+      "recall": 0.576036866359447,
+      "f1": 0.6720430107526881,
+      "roc_auc": 0.982209964926815
+    },
+    "logistic_regression": {
+      "precision": 0.6987951807228916,
+      "recall": 0.8018433179723502,
+      "f1": 0.7467811158798283,
+      "roc_auc": 0.9719032993865598
+    },
+    "random_forest": {
+      "precision": 0.6547085201793722,
+      "recall": 0.6728110599078341,
+      "f1": 0.6636363636363637,
+      "roc_auc": 0.9605528863841373
+    },
+    "gradient_boosting": {
+      "precision": 0.6824644549763034,
+      "recall": 0.663594470046083,
+      "f1": 0.6728971962616822,
+      "roc_auc": 0.9506168465745735
+    }
+  },
+  "cv_results": {
+    "baseline_vibration": {
+      "precision": [
+        0.5631216229233665,
+        0.1013696601252309
+      ],
+      "recall": [
+        0.7619354838709678,
+        0.1007191162896687
+      ],
+      "f1": [
+        0.6408766276365966,
+        0.08718017328638657
+      ],
+      "roc_auc": [
+        0.9548182830799883,
+        0.023178671739728988
+      ]
+    },
+    "logistic_regression": {
+      "precision": [
+        0.6206746375185721,
+        0.09356938315790578
+      ],
+      "recall": [
+        0.9122350230414746,
+        0.044878996398997395
+      ],
+      "f1": [
+        0.7326431628337238,
+        0.057915574368168216
+      ],
+      "roc_auc": [
+        0.9799325225179427,
+        0.007586314292593124
+      ]
+    },
+    "random_forest": {
+      "precision": [
+        0.6436478438442135,
+        0.09165543582991476
+      ],
+      "recall": [
+        0.8580721966205838,
+        0.0680972339888996
+      ],
+      "f1": [
+        0.7290460656356768,
+        0.059376849318728823
+      ],
+      "roc_auc": [
+        0.9719401921785705,
+        0.009049920512507616
+      ]
+    },
+    "gradient_boosting": {
+      "precision": [
+        0.6778538501767468,
+        0.05443139018117711
+      ],
+      "recall": [
+        0.8393932411674347,
+        0.07423284841989393
+      ],
+      "f1": [
+        0.7458742870364353,
+        0.02959812439178656
+      ],
+      "roc_auc": [
+        0.9725373518829421,
+        0.010117363610108562
+      ]
+    }
+  },
+  "lead_time_cv": {
+    "baseline_vibration": {
+      "n_units": 40,
+      "timely_warnings": 23,
+      "missed": 3,
+      "early_alarms": 7,
+      "median_lead_cycles": 35.0,
+      "min_lead_cycles": 0.0
+    },
+    "logistic_regression": {
+      "n_units": 40,
+      "timely_warnings": 24,
+      "missed": 0,
+      "early_alarms": 9,
+      "median_lead_cycles": 35.0,
+      "min_lead_cycles": 2.0
+    },
+    "random_forest": {
+      "n_units": 40,
+      "timely_warnings": 27,
+      "missed": 0,
+      "early_alarms": 5,
+      "median_lead_cycles": 37.0,
+      "min_lead_cycles": 0.0
+    },
+    "gradient_boosting": {
+      "n_units": 40,
+      "timely_warnings": 26,
+      "missed": 1,
+      "early_alarms": 5,
+      "median_lead_cycles": 32.5,
+      "min_lead_cycles": 7.0
+    }
+  },
+  "external_eval": null,
+  "best_model": "logistic_regression",
+  "n_train": 7198,
+  "n_test": 1908,
+  "n_units": 40
+}

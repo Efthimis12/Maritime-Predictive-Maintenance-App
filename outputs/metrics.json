@@ -1,5 +1,13 @@
 {
+  "data_file": "maritime_sensor_data.csv",
+  "selection_rule": "highest mean cross-validation ROC-AUC among the ML models",
   "results": {
+    "baseline_vibration": {
+      "precision": 0.8877887788778878,
+      "recall": 0.867741935483871,
+      "f1": 0.8776508972267537,
+      "roc_auc": 0.9920865805873251
+    },
     "logistic_regression": {
       "precision": 0.7259615384615384,
       "recall": 0.9741935483870968,
@@ -20,6 +28,24 @@
     }
   },
   "cv_results": {
+    "baseline_vibration": {
+      "precision": [
+        0.8782118958177078,
+        0.024873266609536735
+      ],
+      "recall": [
+        0.7903225806451613,
+        0.015301343516943759
+      ],
+      "f1": [
+        0.8316467315149444,
+        0.012582928129848953
+      ],
+      "roc_auc": [
+        0.9879051341691257,
+        0.0007614965079555093
+      ]
+    },
     "logistic_regression": {
       "precision": [
         0.7314590720312355,
@@ -73,6 +99,98 @@
         0.9917928072716904,
         0.001377898616841564
       ]
+    }
+  },
+  "lead_time_cv": {
+    "baseline_vibration": {
+      "n_units": 40,
+      "timely_warnings": 40,
+      "missed": 0,
+      "early_alarms": 0,
+      "median_lead_cycles": 23.5,
+      "min_lead_cycles": 8.0
+    },
+    "logistic_regression": {
+      "n_units": 40,
+      "timely_warnings": 38,
+      "missed": 0,
+      "early_alarms": 2,
+      "median_lead_cycles": 41.5,
+      "min_lead_cycles": 22.0
+    },
+    "random_forest": {
+      "n_units": 40,
+      "timely_warnings": 40,
+      "missed": 0,
+      "early_alarms": 0,
+      "median_lead_cycles": 34.5,
+      "min_lead_cycles": 19.0
+    },
+    "gradient_boosting": {
+      "n_units": 40,
+      "timely_warnings": 40,
+      "missed": 0,
+      "early_alarms": 0,
+      "median_lead_cycles": 31.5,
+      "min_lead_cycles": 15.0
+    }
+  },
+  "external_eval": {
+    "baseline_vibration": {
+      "precision": 0.8436830835117773,
+      "recall": 0.3971774193548387,
+      "f1": 0.5400959561343386,
+      "roc_auc": 0.9539290662494931,
+      "lead_time": {
+        "n_units": 40,
+        "timely_warnings": 19,
+        "missed": 12,
+        "early_alarms": 1,
+        "median_lead_cycles": 15.0,
+        "min_lead_cycles": 1.0
+      }
+    },
+    "logistic_regression": {
+      "precision": 0.7872340425531915,
+      "recall": 0.4848790322580645,
+      "f1": 0.6001247660636307,
+      "roc_auc": 0.9532602948309175,
+      "lead_time": {
+        "n_units": 40,
+        "timely_warnings": 26,
+        "missed": 5,
+        "early_alarms": 1,
+        "median_lead_cycles": 26.0,
+        "min_lead_cycles": 3.0
+      }
+    },
+    "random_forest": {
+      "precision": 0.8711018711018711,
+      "recall": 0.4223790322580645,
+      "f1": 0.5689069925322471,
+      "roc_auc": 0.9615242124325142,
+      "lead_time": {
+        "n_units": 40,
+        "timely_warnings": 23,
+        "missed": 9,
+        "early_alarms": 0,
+        "median_lead_cycles": 17.0,
+        "min_lead_cycles": 1.0
+      }
+    },
+    "gradient_boosting": {
+      "precision": 0.9186046511627907,
+      "recall": 0.07963709677419355,
+      "f1": 0.14656771799628943,
+      "roc_auc": 0.8702701473757026,
+      "lead_time": {
+        "n_units": 40,
+        "timely_warnings": 9,
+        "missed": 23,
+        "early_alarms": 0,
+        "median_lead_cycles": 12.0,
+        "min_lead_cycles": 1.0
+      }
     }
   },
   "best_model": "random_forest",
